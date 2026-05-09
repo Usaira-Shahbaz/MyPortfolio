@@ -1,0 +1,61 @@
+.about { padding-top: 80px; }
+.about__header { margin-bottom: 60px; }
+.about__grid { display: grid; grid-template-columns: 340px 1fr; gap: 32px; align-items: start; }
+.about__left {}
+.about__avatar-card { padding: 32px; text-align: center; }
+.about__avatar {
+  width: 120px; height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--c3), var(--c4));
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px;
+  font-family: 'Syne', sans-serif;
+  font-size: 2rem; font-weight: 800;
+  color: var(--c1);
+  border: 3px solid rgba(132,169,140,0.3);
+}
+.about__name { font-family: 'Syne', sans-serif; font-size: 1.3rem; color: var(--c1); margin-bottom: 6px; }
+.about__role-tag {
+  display: inline-block;
+  padding: 4px 14px;
+  background: rgba(82,121,111,0.2);
+  border: 1px solid rgba(82,121,111,0.3);
+  border-radius: 20px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--c2);
+  margin-bottom: 20px;
+}
+.about__info-list { text-align: left; display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+.info-item { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; border-bottom: 1px solid rgba(82,121,111,0.1); }
+.info-label { font-size: 0.75rem; color: var(--c3); font-family: 'JetBrains Mono', monospace; }
+.info-value { font-size: 0.85rem; color: var(--c1); }
+.info-link { font-size: 0.85rem; color: var(--c2); transition: color 0.3s; }
+.info-link:hover { color: var(--c1); }
+.about__cta-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+.about__right { display: flex; flex-direction: column; gap: 20px; }
+.about__bio, .about__edu, .about__achievements { padding: 28px 32px; }
+.about__bio h3, .about__edu h3, .about__achievements h3 {
+  font-family: 'Syne', sans-serif; font-size: 1.1rem;
+  color: var(--c1); margin-bottom: 16px;
+}
+.about__bio p { color: var(--c2); line-height: 1.8; margin-bottom: 12px; font-size: 0.95rem; }
+
+.edu-item {}
+.edu-degree { font-family: 'Syne', sans-serif; font-weight: 700; color: var(--c1); font-size: 1rem; margin-bottom: 4px; }
+.edu-institution { color: var(--c2); font-size: 0.9rem; margin-bottom: 2px; }
+.edu-period { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: var(--c3); margin-bottom: 12px; }
+.edu-fyp { color: var(--c2); font-size: 0.88rem; margin-bottom: 12px; padding: 10px; background: rgba(82,121,111,0.1); border-radius: 8px; }
+.edu-courses { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.achieve-list { display: flex; flex-direction: column; gap: 16px; }
+.achieve-item { display: flex; align-items: flex-start; gap: 14px; }
+.achieve-icon { font-size: 1.5rem; flex-shrink: 0; }
+.achieve-title { font-weight: 600; color: var(--c1); font-size: 0.95rem; }
+.achieve-sub { color: var(--c2); font-size: 0.83rem; margin-top: 2px; }
+
+@media (max-width: 900px) {
+  .about__grid { grid-template-columns: 1fr; }
+  .about__bio, .about__edu, .about__achievements { padding: 20px; }
+}
